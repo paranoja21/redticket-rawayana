@@ -1,0 +1,6 @@
+{
+  "name": "Rawayana Tour Caracas — Venta de Entradas",
+  "description": "Portal oficial de venta de entradas, selección interactiva de asientos, mapas y pagos con Binance Pay para Rawayana ¿Dónde es el after? Tour en el Estadio Monumental Simón Bolívar, Caracas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
